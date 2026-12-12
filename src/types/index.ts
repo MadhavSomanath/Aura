@@ -47,11 +47,3 @@ export interface AppSettings {
   speechRate: number;     // 0.75 - 1.5
   downloadedVoices?: string[];
 }
-
-export interface VoiceCoachDialogue {
-  cardId: string;
-  userTranscript: string;
-  matchPercent: number;
-  rating: 'Excellent (Pass)' | 'Good' | 'Needs Review';
-  coachFeedback: string;
-}
